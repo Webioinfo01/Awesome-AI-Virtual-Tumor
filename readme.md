@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Awesome AI Virtual Tumor <a href="https://github.com/Webioinfo01/aweskill"><img src="https://raw.githubusercontent.com/Webioinfo01/aweskill/main/logo/aweskill-badge2.svg" alt="aweskill companion"></a></h1>
   <p><strong>A curated survey of AI systems for virtual tumor modeling and simulation.</strong></p>
-  <p>Curation powered by <a href="https://github.com/Webioinfo01/AweAgent">aweagent</a>. Skill management via <a href="https://aweskill.webioinfo.top/">aweskill</a>.</p>
+  <p>Curation powered by <a href="https://github.com/Webioinfo01/awescholar">awescholar</a>. Skill management via <a href="https://aweskill.webioinfo.top/">aweskill</a>.</p>
   <p>
     <strong>English</strong> ·
     <a href="http://awesomeaivt.webioinfo.top/">Website</a> ·
@@ -22,7 +22,7 @@
 
 > Visit the official website at: http://awesomeaivt.webioinfo.top/
 
-This project is collaboratively maintained by our self-developed AI agent (aweagent) and human experts in a human-in-the-loop workflow, combining automated discovery with expert curation to provide a comprehensive survey of AI systems for virtual tumor modeling and simulation.
+This project is collaboratively maintained by our self-developed AI agent ([awescholar](https://github.com/Webioinfo01/awescholar)) and human experts in a human-in-the-loop workflow, combining automated discovery with expert curation to provide a comprehensive survey of AI systems for virtual tumor modeling and simulation.
 
 This repository organizes AI applications for virtual tumor research into fourteen main categories: "Static Models", "Dynamic Models", "Sequence Models", "Drug Models", "Other Models", "AI Agents", "Databases", "Tools & Infrastructure", "Benchmarks", "Evaluation Frameworks", "Methodology", "Reviews", "Other Domain Foundation Models", and "Paper Before 2024".
 
@@ -72,7 +72,7 @@ Machine-readable data: [`docs/data.json`](docs/data.json) — 107 entries with f
 
 This project is powered by:
 
-- **[aweagent](https://github.com/Webioinfo01/AweAgent)** — AI-agent-operated scientific literature discovery and curation. Handles automated paper search, annotation, and filtering for this repository.
+- **[awescholar](https://github.com/Webioinfo01/awescholar)** — AI-agent-operable scientific literature discovery and curation. Handles automated paper search, annotation, and filtering for this repository.
 - **[aweskill](https://github.com/Webioinfo01/aweskill)** — A CLI-first skill package manager that AI agents can operate themselves. Manages skill installation, updates, and projection across 47+ coding agents.
 
 ## Awesome Ecosystem

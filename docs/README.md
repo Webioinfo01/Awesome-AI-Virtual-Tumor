@@ -20,20 +20,21 @@ To properly view and test the `index.html` file and its data dependencies locall
 
 To stop the server, press `Ctrl + C` in your terminal. 
 
-# AweAgent Updater
-Here are some examples of how to use the `aweagent updater` command:
+# awescholar Updater
 
--   **Generate RSS Feed:** 
+Here are some examples of how to use the `awescholar updater` command:
+
+-   **Generate RSS Feed:**
     ```bash
-    aweagent updater --mode rss --archive-file docs/data.json --rss-path docs/rss.xml
+    awescholar updater rss --archive docs/data.json
     ```
 
--   **Update README from Archive:** 
+-   **Refresh README Counts from Archive:**
     ```bash
-    aweagent updater --mode readme --archive-file docs/data.json --readme-path README.md --no-backup
+    awescholar updater counts --archive docs/data.json
     ```
 
--   **Interactively Add a Record:** 
+-   **Interactively Add a Record:**
     ```bash
-    aweagent updater --mode new_interactive --archive-file docs/data.json
-    ``` 
+    awescholar updater add --archive docs/data.json
+    ```

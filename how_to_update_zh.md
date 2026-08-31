@@ -4,11 +4,30 @@
 
 选择**任一**方法：
 
-### 方法一：使用 AweAgent CLI
+### 方法一：让 AI Agent 代劳
 
-1. 安装 AweAgent：`pip install aweagent` 或从 [GitHub](https://github.com/Webioinfo01/AweAgent) 克隆
-2. 配置 `config.json`
-3. 运行：`aweagent crawler --mode config --config config.json`
+如果你在 Claude Code、Codex、Cursor 或其他 coding agent 中工作，告诉它：
+
+```text
+Read https://github.com/Webioinfo01/awescholar/blob/main/README.ai.md and follow it to install awescholar for this agent.
+```
+
+然后用自然语言下达指令，例如：
+
+```text
+用 awescholar skills，搜索最近的 perturbation prediction 论文并更新到项目。
+```
+
+```text
+Using awescholar skills, search for recent perturbation prediction papers and update the project.
+```
+
+Agent 会自动执行以下步骤：
+
+1. **合并**筛选后的论文到 `docs/data.json` —— 按 DOI 去重，新类别自动追加，已有条目保持不变
+2. **重新生成** `docs/rss.xml` —— 保留频道元数据，仅更新条目
+
+> 注意：README 是 website-first 的落地页，论文表格不再内嵌在 README 中 —— 网站（`docs/index.html` + `docs/data.json`）是正式的浏览入口。
 
 ### 方法二：直接编辑
 
@@ -33,36 +52,64 @@
 ### 方法三：交互模式
 
 ```bash
-aweagent updater --mode new_interactive --archive-file docs/data.json
+awescholar updater add --archive docs/data.json
 ```
 
 ### 方法四：从 Semantic Scholar 搜索
 
 ```bash
-# 通过标题搜索（默认）
-aweagent updater --mode new_search --json-file papers.json --search-by title
+# 通过标题搜索并保存待审核
+awescholar updater search --json-file papers.json --by title
 
 # 通过 DOI 搜索
-aweagent updater --mode new_search --json-file papers.json --search-by doi
+awescholar updater search --json-file papers.json --by doi
+
+# 搜索后直接加入归档
+awescholar updater search --archive docs/data.json --by title
 ```
 
-> ✅ **更新数据后即可提交 Pull Request！**
+> 更新数据后即可提交 Pull Request。
 
 ---
 
-## 第二部分：转换数据（仅维护者）
+## 第二部分：合并与发布（仅维护者）
 
-执行转换数据前，需要人工校正一遍"updater_filter.json" 中的内容是否合适。
+合并前，先人工审核一遍 `updater_filter.json` 中的内容是否合适。
+
+### 步骤 1：将新数据合并到归档
 
 ```bash
-# 步骤1：将新数据转换为归档格式
-aweagent updater --mode new2old_json --new-data month_reports/2506_1/updater_filter.json --archive-file docs/data.json
-
-# 步骤2：readme.md — 不再自动更新
-# README 现在是网站优先的落地页（论文表格已移除），此步骤可跳过。
-
-# 步骤3：生成 RSS 订阅
-aweagent updater --mode rss --rss-path docs/rss.xml --archive-file docs/data.json
+awescholar updater update --direction new2old --input updater_filter.json --archive docs/data.json
 ```
 
-不使用 AweAgent 时，仅需执行步骤 3。
+### 步骤 2：刷新 README 计数
+
+```bash
+awescholar updater counts --archive docs/data.json
+```
+
+README 是 website-first 的（无内嵌表格）—— 该命令会根据归档刷新 papers 徽章和 "Browse the Collection" 各分类的计数。
+
+### 步骤 3：生成 RSS 订阅
+
+```bash
+awescholar updater rss --archive docs/data.json
+```
+
+步骤 1 和 3 也可以在发现流水线结束后自动执行 —— 在 `config.json` 中设置 `merge_new_to_old: true` 和 `data_json_path: "docs/data.json"`，然后：
+
+```bash
+awescholar --config config.json crawler run
+```
+
+---
+
+## 安装 awescholar
+
+```bash
+pip install awescholar
+```
+
+基于 skill 的 AI agent 集成见 [README.ai.md](https://github.com/Webioinfo01/awescholar/blob/main/README.ai.md)。
+
+本地查看 `docs/index.html`（浏览器直接用 `file://` 打开会因 CORS 无法加载 `data.json`）见 [docs/README.md](docs/README.md)。
