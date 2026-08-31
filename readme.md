@@ -1,9 +1,10 @@
 <div align="center">
   <h1>Awesome AI Virtual Tumor <a href="https://github.com/Webioinfo01/aweskill"><img src="https://raw.githubusercontent.com/Webioinfo01/aweskill/main/logo/aweskill-badge2.svg" alt="aweskill companion"></a></h1>
   <p><strong>A curated survey of AI systems for virtual tumor modeling and simulation.</strong></p>
-  <p>Curation powered by <a href="https://github.com/Webioinfo01/awescholar">awescholar</a>. Skill management via <a href="https://aweskill.webioinfo.top/">aweskill</a>.</p>
+  <p>Paper discovery, annotation, and filtering powered by <a href="https://github.com/Webioinfo01/awescholar">awescholar</a>. Skill management via <a href="https://aweskill.webioinfo.top/">aweskill</a>.</p>
   <p>
     <strong>English</strong> ·
+    <a href="./README.zh-CN.md">简体中文</a> ·
     <a href="http://awesomeaivt.webioinfo.top/">Website</a> ·
     <a href="https://we.webioinfo.top/">Webioinfo</a>
   </p>
@@ -22,7 +23,7 @@
 
 > Visit the official website at: http://awesomeaivt.webioinfo.top/
 
-This project is collaboratively maintained by our self-developed AI agent ([awescholar](https://github.com/Webioinfo01/awescholar)) and human experts in a human-in-the-loop workflow, combining automated discovery with expert curation to provide a comprehensive survey of AI systems for virtual tumor modeling and simulation.
+This project is collaboratively maintained by our self-developed AI agent and human experts in a human-in-the-loop workflow, combining automated discovery with expert curation to provide a comprehensive survey of AI systems for virtual tumor modeling and simulation. Paper discovery, annotation, and filtering are powered by [awescholar](https://github.com/Webioinfo01/awescholar) — an AI-agent-operable scientific literature curator. Skill management is handled via [aweskill](https://aweskill.webioinfo.top/).
 
 This repository organizes AI applications for virtual tumor research into fourteen main categories: "Static Models", "Dynamic Models", "Sequence Models", "Drug Models", "Other Models", "AI Agents", "Databases", "Tools & Infrastructure", "Benchmarks", "Evaluation Frameworks", "Methodology", "Reviews", "Other Domain Foundation Models", and "Paper Before 2024".
 
@@ -34,7 +35,7 @@ This repository organizes AI applications for virtual tumor research into fourte
 
 ## 🌐 Browse the Collection
 
-All 107 papers live on the [website](http://awesomeaivt.webioinfo.top/) — with search, category tabs, and per-year statistics:
+All 107 papers live on the [website](http://awesomeaivt.webioinfo.top/) — with instant search across papers, teams, domains and venues, category tabs, and per-year statistics:
 
 **→ http://awesomeaivt.webioinfo.top/**
 

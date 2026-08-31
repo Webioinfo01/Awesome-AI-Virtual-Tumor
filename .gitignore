@@ -8,4 +8,8 @@ docs/.DS_Store
 .DS_Store
 month_reports/2511_2/updater_filter2.json
 /updater
-/Ref
+/month_reports/archive
+/month_reports/test
+
+# Awesome submission draft
+readme_awesome.md
