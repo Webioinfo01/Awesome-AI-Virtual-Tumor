@@ -1,4 +1,4 @@
-# How to Update
+# Contributing
 
 ## Add or Update Data (Contributors)
 
@@ -15,11 +15,11 @@ Read https://github.com/Webioinfo01/awescholar/blob/main/README.ai.md and follow
 Then ask the agent in natural language. For example:
 
 ```text
-Using awescholar skills, search for recent perturbation prediction papers and update the project.
+Using awescholar skills, search for recent virtual tumor papers and update the project.
 ```
 
 ```text
-用 awescholar skills，搜索最近的 perturbation prediction 论文并更新到项目。
+用 awescholar skills，搜索最近的 virtual tumor 论文并更新到项目。
 ```
 
 The agent will automatically execute the following steps:
@@ -64,7 +64,7 @@ awescholar updater search --json-file papers.json --by title
 # Search by DOI
 awescholar updater search --json-file papers.json --by doi
 
-# Search and add directly to the archive
+# Search and add directly to archive
 awescholar updater search --archive docs/data.json --by title
 ```
 
@@ -112,4 +112,23 @@ pip install awescholar
 
 For skill-based AI agent integration, see [README.ai.md](https://github.com/Webioinfo01/awescholar/blob/main/README.ai.md).
 
-For viewing `docs/index.html` locally (browsers block direct `file://` loading of `data.json`), see [docs/README.md](docs/README.md).
+---
+
+## Local Development Setup
+
+If you are opening `index.html` locally (e.g., by double-clicking the file), you might encounter issues with loading `data.json` due to browser security restrictions (CORS).
+
+To properly view and test the `index.html` file and its data dependencies locally, serve the files using a simple HTTP server:
+
+1. Open your terminal.
+2. Navigate to the `docs` directory:
+   ```bash
+   cd docs
+   ```
+3. Start a local HTTP server:
+   ```bash
+   python -m http.server
+   ```
+4. Open your browser and navigate to `http://localhost:8000`, then click on `index.html`.
+
+To stop the server, press `Ctrl + C` in your terminal.

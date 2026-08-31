@@ -115,7 +115,7 @@ If Awesome AI Virtual Tumor saves you time, consider supporting it:
 
 ## Contributing
 
-Contributions are welcome! Please see [how_to_update.md](how_to_update.md) for instructions on how to add new entries.
+Contributions are welcome! Please see [CONTRIBUTING.md](docs/CONTRIBUTING.md) for instructions on how to add new entries.
 
 ## License
 
