@@ -58,11 +58,11 @@ Before executing data conversion, manually verify that the content in "updater_f
 # Step 1: Convert new data to archive format
 aweagent updater --mode new2old_json --new-data month_reports/2512_1/updater_filter.json --archive-file docs/data.json
 
-# Step 2: Update readme.md
-aweagent updater --mode readme --readme-path readme.md --archive-file docs/data.json --no-backup
+# Step 2: readme.md — no longer updated automatically
+# The README is now a website-first landing page (paper tables removed); skip this step.
 
 # Step 3: Generate RSS feed
 aweagent updater --mode rss --rss-path docs/rss.xml --archive-file docs/data.json
 ```
 
-Without AweAgent, only Steps 2 & 3 are needed.
+Without AweAgent, only Step 3 is needed.

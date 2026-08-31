@@ -758,6 +758,15 @@
                 initCharts();
             setupEventListeners();
                 showSection('all-projects');
+
+                // Deep-link support: open the category named in the URL hash (e.g. #static-models)
+                const hash = window.location.hash ? window.location.hash.slice(1) : '';
+                const deepTab = hash ? document.querySelector(`.category-tab[data-section="${hash}"]`) : null;
+                if (deepTab) {
+                    showSection(hash);
+                    document.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+                    deepTab.classList.add('active');
+                }
             }, 800);
         }
 

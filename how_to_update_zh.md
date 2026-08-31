@@ -58,11 +58,11 @@ aweagent updater --mode new_search --json-file papers.json --search-by doi
 # 步骤1：将新数据转换为归档格式
 aweagent updater --mode new2old_json --new-data month_reports/2506_1/updater_filter.json --archive-file docs/data.json
 
-# 步骤2：更新 readme.md
-aweagent updater --mode readme --readme-path readme.md --archive-file docs/data.json --no-backup
+# 步骤2：readme.md — 不再自动更新
+# README 现在是网站优先的落地页（论文表格已移除），此步骤可跳过。
 
 # 步骤3：生成 RSS 订阅
 aweagent updater --mode rss --rss-path docs/rss.xml --archive-file docs/data.json
 ```
 
-不使用 AweAgent 时，仅需执行步骤 2 和 3。
+不使用 AweAgent 时，仅需执行步骤 3。
