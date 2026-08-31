@@ -1,13 +1,36 @@
-# Awesome AI Virtual Tumor<a href="https://github.com/Webioinfo01/aweskill"><img src="https://raw.githubusercontent.com/Webioinfo01/aweskill/main/logo/aweskill-badge2.svg" alt="aweskill companion"></a>
-[![Website](https://img.shields.io/website?url=http%3A//awesomeaivt.webioinfo.top/)](http://awesomeaivt.webioinfo.top/)
-[![GitHub Stars](https://img.shields.io/github/stars/Webioinfo01/Awesome-AI-Virtual-Tumor?style=social)](https://github.com/Webioinfo01/Awesome-AI-Virtual-Tumor) 
-[![visitors](https://visitor-badge.laobi.icu/badge?page_id=Webioinfo01.Awesome-AI-Virtual-Tumor)](https://github.com/Webioinfo01/Awesome-AI-Virtual-Tumor)
+<div align="center">
+  <h1>Awesome AI Virtual Tumor <a href="https://github.com/Webioinfo01/aweskill"><img src="https://raw.githubusercontent.com/Webioinfo01/aweskill/main/logo/aweskill-badge2.svg" alt="aweskill companion"></a></h1>
+  <p><strong>A curated survey of AI systems for virtual tumor modeling and simulation.</strong></p>
+  <p>Curation powered by <a href="https://github.com/Webioinfo01/AweAgent">aweagent</a>. Skill management via <a href="https://aweskill.webioinfo.top/">aweskill</a>.</p>
+  <p>
+    <strong>English</strong> ·
+    <a href="http://awesomeaivt.webioinfo.top/">Website</a> ·
+    <a href="https://we.webioinfo.top/">Webioinfo</a>
+  </p>
+  <p>
+    <a href="http://awesomeaivt.webioinfo.top/"><img src="https://img.shields.io/website?url=http%3A//awesomeaivt.webioinfo.top/&style=flat-square" alt="Website"></a>
+    <a href="https://github.com/Webioinfo01/Awesome-AI-Virtual-Tumor"><img src="https://img.shields.io/github/stars/Webioinfo01/Awesome-AI-Virtual-Tumor?style=social" alt="GitHub Stars"></a>
+    <a href="https://github.com/Webioinfo01/Awesome-AI-Virtual-Tumor"><img src="https://visitor-badge.laobi.icu/badge?page_id=Webioinfo01.Awesome-AI-Virtual-Tumor" alt="Visitors"></a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/license-MPL--2.0-22C55E?style=flat-square" alt="License">
+    <img src="https://img.shields.io/badge/categories-14-7C3AED?style=flat-square" alt="Categories">
+    <img src="https://img.shields.io/badge/papers-107-0EA5E9?style=flat-square" alt="Papers">
+    <img src="https://img.shields.io/badge/updated-2026.08-334155?style=flat-square" alt="Last updated">
+  </p>
+</div>
 
-**Visit the official website at: http://awesomeaivt.webioinfo.top/**
+> Visit the official website at: http://awesomeaivt.webioinfo.top/
 
 This project is collaboratively maintained by our self-developed AI agent (aweagent) and human experts in a human-in-the-loop workflow, combining automated discovery with expert curation to provide a comprehensive survey of AI systems for virtual tumor modeling and simulation.
 
 This repository organizes AI applications for virtual tumor research into fourteen main categories: "Static Models", "Dynamic Models", "Sequence Models", "Drug Models", "Other Models", "AI Agents", "Databases", "Tools & Infrastructure", "Benchmarks", "Evaluation Frameworks", "Methodology", "Reviews", "Other Domain Foundation Models", and "Paper Before 2024".
+
+## 📋 Table of Contents
+- [🌐 Browse the Collection](#browse-the-collection)
+- [🔗 Other Awesome Projects](#other-awesome-projects)
+- [Contributing](#contributing)
+- [Citation](#citation)
 
 ## 🌐 Browse the Collection
 
@@ -44,6 +67,13 @@ Machine-readable data: [`docs/data.json`](docs/data.json) — 107 entries with f
 - [**awesome-single-cell**](https://github.com/seandavi/awesome-single-cell) ![GitHub Stars](https://img.shields.io/github/stars/seandavi/awesome-single-cell)
 - [**Awesome-Bioinformatics**](https://github.com/danielecook/Awesome-Bioinformatics) ![GitHub Stars](https://img.shields.io/github/stars/danielecook/Awesome-Bioinformatics)
 - [**awesome**](https://github.com/sindresorhus/awesome) ![GitHub Stars](https://img.shields.io/github/stars/sindresorhus/awesome)
+
+## Supported by
+
+This project is powered by:
+
+- **[aweagent](https://github.com/Webioinfo01/AweAgent)** — AI-agent-operated scientific literature discovery and curation. Handles automated paper search, annotation, and filtering for this repository.
+- **[aweskill](https://github.com/Webioinfo01/aweskill)** — A CLI-first skill package manager that AI agents can operate themselves. Manages skill installation, updates, and projection across 47+ coding agents.
 
 ## Awesome Ecosystem
 
