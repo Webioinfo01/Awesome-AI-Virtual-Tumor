@@ -1,4 +1,4 @@
-# Awesome AI Virtual Tumor[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome AI Virtual Tumor[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) <a href="https://github.com/Webioinfo01/aweskill"><img src="https://raw.githubusercontent.com/Webioinfo01/aweskill/main/logo/aweskill-badge2.svg" alt="aweskill companion"></a>
 [![Website](https://img.shields.io/website?url=http%3A//awesomeaivt.webioinfo.top/)](http://awesomeaivt.webioinfo.top/)
 [![GitHub Stars](https://img.shields.io/github/stars/Webioinfo01/Awesome-AI-Virtual-Tumor?style=social)](https://github.com/Webioinfo01/Awesome-AI-Virtual-Tumor) 
 [![visitors](https://visitor-badge.laobi.icu/badge?page_id=Webioinfo01.Awesome-AI-Virtual-Tumor)](https://github.com/Webioinfo01/Awesome-AI-Virtual-Tumor)
