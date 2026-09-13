@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/license-MPL--2.0-22C55E?style=flat-square" alt="License">
     <img src="https://img.shields.io/badge/categories-14-7C3AED?style=flat-square" alt="Categories">
     <img src="https://img.shields.io/badge/papers-107-0EA5E9?style=flat-square" alt="Papers">
-    <img src="https://img.shields.io/badge/updated-2026.08-334155?style=flat-square" alt="Last updated">
+    <img src="https://img.shields.io/badge/updated-2026.09-334155?style=flat-square" alt="Last updated">
   </p>
 </div>
 
